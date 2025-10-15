@@ -1,0 +1,9 @@
+Django>=3.2
+requests
+beautifulsoup4
+googletrans==4.0.0-rc1
+gunicorn
+whitenoise
+dj-database-url
+python-dotenv
+vercel-wsgi
